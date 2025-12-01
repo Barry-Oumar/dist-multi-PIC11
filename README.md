@@ -242,8 +242,8 @@ Les contributions sont les bienvenues! Pour proposer des améliorations:
 ## 📧 Contact
 
 Pour toute question ou suggestion:
-- 📧 Email: [votre.email@um5.ac.ma](mailto:votre.email@um5.ac.ma)
-- 🎓 Institution: Université Mohammed V de Rabat
+- 📧 Email: [oumarbarry75271687@gmail.com](mailto:oumarbarry75271687@gmail.com)
+- 🎓 Institution: Facluté des Sciences et Techniques de Settat
 
 ---
 
